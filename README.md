@@ -15,4 +15,4 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 - [AVIF to JPG Converter](https://avifjpg.online/)
-- [Second Site Name](https://your-second-site.com/)
+- [Free HEIC to PDF Converter](https://freeheic2pdf.online/)
